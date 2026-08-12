@@ -1,0 +1,809 @@
+[
+  {
+    "workload": "vector",
+    "status": "no_crossover_detected",
+    "points": [
+      {
+        "workload": "vector",
+        "problem_size": 1024,
+        "cpu_median_ms": 0.007,
+        "gpu_median_ms": 0.509,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.502,
+        "speedup_cpu_over_gpu": 0.0137524557956778
+      },
+      {
+        "workload": "vector",
+        "problem_size": 2048,
+        "cpu_median_ms": 0.007,
+        "gpu_median_ms": 0.5159,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.5089,
+        "speedup_cpu_over_gpu": 0.013568521031207597
+      },
+      {
+        "workload": "vector",
+        "problem_size": 4096,
+        "cpu_median_ms": 0.0092,
+        "gpu_median_ms": 0.5668500000000001,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.5576500000000001,
+        "speedup_cpu_over_gpu": 0.01623004322131075
+      },
+      {
+        "workload": "vector",
+        "problem_size": 8192,
+        "cpu_median_ms": 0.0108,
+        "gpu_median_ms": 0.62375,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.61295,
+        "speedup_cpu_over_gpu": 0.017314629258517036
+      },
+      {
+        "workload": "vector",
+        "problem_size": 16384,
+        "cpu_median_ms": 0.01295,
+        "gpu_median_ms": 0.6863,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.67335,
+        "speedup_cpu_over_gpu": 0.018869299140317645
+      },
+      {
+        "workload": "vector",
+        "problem_size": 32768,
+        "cpu_median_ms": 0.0258,
+        "gpu_median_ms": 0.8687499999999999,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.8429499999999999,
+        "speedup_cpu_over_gpu": 0.02969784172661871
+      },
+      {
+        "workload": "vector",
+        "problem_size": 65536,
+        "cpu_median_ms": 0.045899999999999996,
+        "gpu_median_ms": 1.0166,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.9706999999999999,
+        "speedup_cpu_over_gpu": 0.0451505016722408
+      },
+      {
+        "workload": "vector",
+        "problem_size": 131072,
+        "cpu_median_ms": 0.09595000000000001,
+        "gpu_median_ms": 1.4464000000000001,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.3504500000000002,
+        "speedup_cpu_over_gpu": 0.0663371128318584
+      },
+      {
+        "workload": "vector",
+        "problem_size": 262144,
+        "cpu_median_ms": 1.1969500000000002,
+        "gpu_median_ms": 3.11175,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.9147999999999996,
+        "speedup_cpu_over_gpu": 0.3846549369325943
+      },
+      {
+        "workload": "vector",
+        "problem_size": 524288,
+        "cpu_median_ms": 2.2582000000000004,
+        "gpu_median_ms": 4.7661999999999995,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 2.507999999999999,
+        "speedup_cpu_over_gpu": 0.47379463723721216
+      },
+      {
+        "workload": "vector",
+        "problem_size": 1048576,
+        "cpu_median_ms": 4.9326,
+        "gpu_median_ms": 8.696349999999999,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 3.763749999999999,
+        "speedup_cpu_over_gpu": 0.5672034819205759
+      },
+      {
+        "workload": "vector",
+        "problem_size": 2097152,
+        "cpu_median_ms": 11.482949999999999,
+        "gpu_median_ms": 14.24225,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 2.7593000000000014,
+        "speedup_cpu_over_gpu": 0.8062595446646421
+      },
+      {
+        "workload": "vector",
+        "problem_size": 4194304,
+        "cpu_median_ms": 14.2695,
+        "gpu_median_ms": 24.32985,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 10.06035,
+        "speedup_cpu_over_gpu": 0.5865017663487445
+      },
+      {
+        "workload": "vector",
+        "problem_size": 8388608,
+        "cpu_median_ms": 36.14705,
+        "gpu_median_ms": 90.98310000000001,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 54.83605000000001,
+        "speedup_cpu_over_gpu": 0.39729411286271843
+      },
+      {
+        "workload": "vector",
+        "problem_size": 16777216,
+        "cpu_median_ms": 101.89775,
+        "gpu_median_ms": 109.1748,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 7.277050000000003,
+        "speedup_cpu_over_gpu": 0.9333449660544374
+      }
+    ],
+    "crossover_estimate": null,
+    "trial": 0
+  },
+  {
+    "workload": "matmul",
+    "status": "crossover_detected",
+    "points": [
+      {
+        "workload": "matmul",
+        "problem_size": 32,
+        "cpu_median_ms": 0.016649999999999998,
+        "gpu_median_ms": 1.04025,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.0235999999999998,
+        "speedup_cpu_over_gpu": 0.016005767844268205
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 64,
+        "cpu_median_ms": 0.01845,
+        "gpu_median_ms": 0.70075,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.6823,
+        "speedup_cpu_over_gpu": 0.026328933285765254
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 128,
+        "cpu_median_ms": 0.38805,
+        "gpu_median_ms": 0.5959,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.20784999999999998,
+        "speedup_cpu_over_gpu": 0.6511998657492868
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 256,
+        "cpu_median_ms": 0.86795,
+        "gpu_median_ms": 0.98035,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.11240000000000006,
+        "speedup_cpu_over_gpu": 0.8853470699240067
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 512,
+        "cpu_median_ms": 2.18315,
+        "gpu_median_ms": 3.4681,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.2849500000000003,
+        "speedup_cpu_over_gpu": 0.629494535913036
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1024,
+        "cpu_median_ms": 14.4315,
+        "gpu_median_ms": 16.821350000000002,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 2.3898500000000027,
+        "speedup_cpu_over_gpu": 0.8579275741839981
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1152,
+        "cpu_median_ms": 9.88585,
+        "gpu_median_ms": 14.0542,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 4.16835,
+        "speedup_cpu_over_gpu": 0.7034089453686442
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1216,
+        "cpu_median_ms": 10.4133,
+        "gpu_median_ms": 17.31065,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 6.897349999999999,
+        "speedup_cpu_over_gpu": 0.6015545343473526
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1248,
+        "cpu_median_ms": 24.10805,
+        "gpu_median_ms": 24.737099999999998,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.6290499999999994,
+        "speedup_cpu_over_gpu": 0.9745705842641216
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1264,
+        "cpu_median_ms": 29.6045,
+        "gpu_median_ms": 24.7021,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -4.9024,
+        "speedup_cpu_over_gpu": 1.1984608596030297
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1280,
+        "cpu_median_ms": 31.1276,
+        "gpu_median_ms": 25.14885,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -5.978750000000002,
+        "speedup_cpu_over_gpu": 1.2377345286166168
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1536,
+        "cpu_median_ms": 58.9724,
+        "gpu_median_ms": 37.06395,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -21.908450000000002,
+        "speedup_cpu_over_gpu": 1.5910986281818318
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 2048,
+        "cpu_median_ms": 111.66925,
+        "gpu_median_ms": 50.00635,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -61.66290000000001,
+        "speedup_cpu_over_gpu": 2.2331013961226924
+      }
+    ],
+    "crossover_interval": [
+      1248,
+      1264
+    ],
+    "crossover_estimate": 1256.0,
+    "trial": 0
+  },
+  {
+    "workload": "vector",
+    "status": "no_crossover_detected",
+    "points": [
+      {
+        "workload": "vector",
+        "problem_size": 1024,
+        "cpu_median_ms": 0.00285,
+        "gpu_median_ms": 0.21625,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.2134,
+        "speedup_cpu_over_gpu": 0.013179190751445087
+      },
+      {
+        "workload": "vector",
+        "problem_size": 2048,
+        "cpu_median_ms": 0.0028,
+        "gpu_median_ms": 0.30195,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.29914999999999997,
+        "speedup_cpu_over_gpu": 0.009273058453386322
+      },
+      {
+        "workload": "vector",
+        "problem_size": 4096,
+        "cpu_median_ms": 0.00615,
+        "gpu_median_ms": 0.33925,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.3331,
+        "speedup_cpu_over_gpu": 0.01812822402358143
+      },
+      {
+        "workload": "vector",
+        "problem_size": 8192,
+        "cpu_median_ms": 0.0079,
+        "gpu_median_ms": 0.4171,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.4092,
+        "speedup_cpu_over_gpu": 0.018940302085830737
+      },
+      {
+        "workload": "vector",
+        "problem_size": 16384,
+        "cpu_median_ms": 0.00835,
+        "gpu_median_ms": 0.5653,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.5569500000000001,
+        "speedup_cpu_over_gpu": 0.014770918096585883
+      },
+      {
+        "workload": "vector",
+        "problem_size": 32768,
+        "cpu_median_ms": 0.0137,
+        "gpu_median_ms": 0.6599,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.6462,
+        "speedup_cpu_over_gpu": 0.020760721321412334
+      },
+      {
+        "workload": "vector",
+        "problem_size": 65536,
+        "cpu_median_ms": 0.027,
+        "gpu_median_ms": 0.56565,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.53865,
+        "speedup_cpu_over_gpu": 0.0477326968973747
+      },
+      {
+        "workload": "vector",
+        "problem_size": 131072,
+        "cpu_median_ms": 0.0776,
+        "gpu_median_ms": 1.20145,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.12385,
+        "speedup_cpu_over_gpu": 0.06458862208165135
+      },
+      {
+        "workload": "vector",
+        "problem_size": 262144,
+        "cpu_median_ms": 0.668,
+        "gpu_median_ms": 2.3851,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.7170999999999998,
+        "speedup_cpu_over_gpu": 0.2800721143767557
+      },
+      {
+        "workload": "vector",
+        "problem_size": 524288,
+        "cpu_median_ms": 1.4570500000000002,
+        "gpu_median_ms": 4.4304,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 2.9733499999999995,
+        "speedup_cpu_over_gpu": 0.3288754965691586
+      },
+      {
+        "workload": "vector",
+        "problem_size": 1048576,
+        "cpu_median_ms": 6.301550000000001,
+        "gpu_median_ms": 15.0724,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 8.77085,
+        "speedup_cpu_over_gpu": 0.4180853745919695
+      },
+      {
+        "workload": "vector",
+        "problem_size": 2097152,
+        "cpu_median_ms": 12.45255,
+        "gpu_median_ms": 27.45015,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 14.9976,
+        "speedup_cpu_over_gpu": 0.4536423298233343
+      },
+      {
+        "workload": "vector",
+        "problem_size": 4194304,
+        "cpu_median_ms": 28.393250000000002,
+        "gpu_median_ms": 46.139700000000005,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 17.746450000000003,
+        "speedup_cpu_over_gpu": 0.6153756959841524
+      },
+      {
+        "workload": "vector",
+        "problem_size": 8388608,
+        "cpu_median_ms": 21.66425,
+        "gpu_median_ms": 89.60505,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 67.94080000000001,
+        "speedup_cpu_over_gpu": 0.24177487764361494
+      },
+      {
+        "workload": "vector",
+        "problem_size": 16777216,
+        "cpu_median_ms": 52.6047,
+        "gpu_median_ms": 121.1096,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 68.50489999999999,
+        "speedup_cpu_over_gpu": 0.43435615343457495
+      }
+    ],
+    "crossover_estimate": null,
+    "trial": 1
+  },
+  {
+    "workload": "matmul",
+    "status": "crossover_detected",
+    "points": [
+      {
+        "workload": "matmul",
+        "problem_size": 32,
+        "cpu_median_ms": 0.018250000000000002,
+        "gpu_median_ms": 1.3757000000000001,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.35745,
+        "speedup_cpu_over_gpu": 0.013265973686123428
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 64,
+        "cpu_median_ms": 0.032350000000000004,
+        "gpu_median_ms": 1.48905,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.4566999999999999,
+        "speedup_cpu_over_gpu": 0.02172526107249589
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 128,
+        "cpu_median_ms": 0.5600499999999999,
+        "gpu_median_ms": 1.1059,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.5458500000000002,
+        "speedup_cpu_over_gpu": 0.5064201103173884
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 256,
+        "cpu_median_ms": 0.9592,
+        "gpu_median_ms": 1.3931,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.43389999999999995,
+        "speedup_cpu_over_gpu": 0.6885363577632618
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 512,
+        "cpu_median_ms": 3.5709,
+        "gpu_median_ms": 4.697900000000001,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.1270000000000007,
+        "speedup_cpu_over_gpu": 0.7601055790885288
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 768,
+        "cpu_median_ms": 10.200949999999999,
+        "gpu_median_ms": 12.7645,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 2.563550000000001,
+        "speedup_cpu_over_gpu": 0.7991656547455833
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 800,
+        "cpu_median_ms": 7.1098,
+        "gpu_median_ms": 10.927,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 3.8171999999999997,
+        "speedup_cpu_over_gpu": 0.6506634940971905
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 816,
+        "cpu_median_ms": 13.05555,
+        "gpu_median_ms": 14.256450000000001,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.2009000000000007,
+        "speedup_cpu_over_gpu": 0.9157644434624328
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 824,
+        "cpu_median_ms": 10.8463,
+        "gpu_median_ms": 13.92525,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 3.0789500000000007,
+        "speedup_cpu_over_gpu": 0.7788944543185938
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 832,
+        "cpu_median_ms": 10.370049999999999,
+        "gpu_median_ms": 8.3962,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -1.9738499999999988,
+        "speedup_cpu_over_gpu": 1.2350884924132344
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 896,
+        "cpu_median_ms": 13.98435,
+        "gpu_median_ms": 12.7697,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -1.214649999999999,
+        "speedup_cpu_over_gpu": 1.0951196974087096
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1024,
+        "cpu_median_ms": 30.9721,
+        "gpu_median_ms": 20.77985,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -10.192250000000001,
+        "speedup_cpu_over_gpu": 1.4904871786851206
+      }
+    ],
+    "crossover_interval": [
+      824,
+      832
+    ],
+    "crossover_estimate": 828.0,
+    "trial": 1
+  },
+  {
+    "workload": "vector",
+    "status": "no_crossover_detected",
+    "points": [
+      {
+        "workload": "vector",
+        "problem_size": 1024,
+        "cpu_median_ms": 0.008,
+        "gpu_median_ms": 0.9671000000000001,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.9591000000000001,
+        "speedup_cpu_over_gpu": 0.008272153862061834
+      },
+      {
+        "workload": "vector",
+        "problem_size": 2048,
+        "cpu_median_ms": 0.00825,
+        "gpu_median_ms": 0.9261,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.91785,
+        "speedup_cpu_over_gpu": 0.008908325234855847
+      },
+      {
+        "workload": "vector",
+        "problem_size": 4096,
+        "cpu_median_ms": 0.01675,
+        "gpu_median_ms": 1.16345,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.1467,
+        "speedup_cpu_over_gpu": 0.014396836993424728
+      },
+      {
+        "workload": "vector",
+        "problem_size": 8192,
+        "cpu_median_ms": 0.0165,
+        "gpu_median_ms": 1.17395,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.15745,
+        "speedup_cpu_over_gpu": 0.014055113079773415
+      },
+      {
+        "workload": "vector",
+        "problem_size": 16384,
+        "cpu_median_ms": 0.018,
+        "gpu_median_ms": 1.0469,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.0289,
+        "speedup_cpu_over_gpu": 0.017193619256853566
+      },
+      {
+        "workload": "vector",
+        "problem_size": 32768,
+        "cpu_median_ms": 0.0329,
+        "gpu_median_ms": 1.4428999999999998,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.41,
+        "speedup_cpu_over_gpu": 0.022801302931596094
+      },
+      {
+        "workload": "vector",
+        "problem_size": 65536,
+        "cpu_median_ms": 0.07475000000000001,
+        "gpu_median_ms": 1.85135,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.7766,
+        "speedup_cpu_over_gpu": 0.04037594188024955
+      },
+      {
+        "workload": "vector",
+        "problem_size": 131072,
+        "cpu_median_ms": 0.26844999999999997,
+        "gpu_median_ms": 3.0031,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 2.73465,
+        "speedup_cpu_over_gpu": 0.08939096267190569
+      },
+      {
+        "workload": "vector",
+        "problem_size": 262144,
+        "cpu_median_ms": 1.6229,
+        "gpu_median_ms": 5.5461,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 3.9232,
+        "speedup_cpu_over_gpu": 0.29262003930690034
+      },
+      {
+        "workload": "vector",
+        "problem_size": 524288,
+        "cpu_median_ms": 3.0946,
+        "gpu_median_ms": 8.132950000000001,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 5.038350000000001,
+        "speedup_cpu_over_gpu": 0.38050154003159975
+      },
+      {
+        "workload": "vector",
+        "problem_size": 1048576,
+        "cpu_median_ms": 7.16385,
+        "gpu_median_ms": 15.2274,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 8.06355,
+        "speedup_cpu_over_gpu": 0.47045785885968716
+      },
+      {
+        "workload": "vector",
+        "problem_size": 2097152,
+        "cpu_median_ms": 11.1736,
+        "gpu_median_ms": 24.81165,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 13.63805,
+        "speedup_cpu_over_gpu": 0.45033683773549926
+      },
+      {
+        "workload": "vector",
+        "problem_size": 4194304,
+        "cpu_median_ms": 14.3407,
+        "gpu_median_ms": 45.7265,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 31.385800000000003,
+        "speedup_cpu_over_gpu": 0.3136190174187834
+      },
+      {
+        "workload": "vector",
+        "problem_size": 8388608,
+        "cpu_median_ms": 34.4459,
+        "gpu_median_ms": 50.6951,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 16.249199999999995,
+        "speedup_cpu_over_gpu": 0.6794719805267176
+      },
+      {
+        "workload": "vector",
+        "problem_size": 16777216,
+        "cpu_median_ms": 34.61155,
+        "gpu_median_ms": 88.70285000000001,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 54.09130000000001,
+        "speedup_cpu_over_gpu": 0.3901965945851796
+      }
+    ],
+    "crossover_estimate": null,
+    "trial": 2
+  },
+  {
+    "workload": "matmul",
+    "status": "crossover_detected",
+    "points": [
+      {
+        "workload": "matmul",
+        "problem_size": 32,
+        "cpu_median_ms": 0.0034,
+        "gpu_median_ms": 0.26070000000000004,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.25730000000000003,
+        "speedup_cpu_over_gpu": 0.013041810510164937
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 64,
+        "cpu_median_ms": 0.0088,
+        "gpu_median_ms": 0.3681,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.3593,
+        "speedup_cpu_over_gpu": 0.023906547133931
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 128,
+        "cpu_median_ms": 0.1517,
+        "gpu_median_ms": 0.4846,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.3329,
+        "speedup_cpu_over_gpu": 0.3130416838629798
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 256,
+        "cpu_median_ms": 0.32155,
+        "gpu_median_ms": 0.9545,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 0.63295,
+        "speedup_cpu_over_gpu": 0.33687794656888426
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 512,
+        "cpu_median_ms": 1.0755,
+        "gpu_median_ms": 2.4139,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.3384,
+        "speedup_cpu_over_gpu": 0.4455445544554455
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1024,
+        "cpu_median_ms": 7.3712,
+        "gpu_median_ms": 8.68695,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 1.3157499999999995,
+        "speedup_cpu_over_gpu": 0.8485371735764566
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1088,
+        "cpu_median_ms": 16.72155,
+        "gpu_median_ms": 26.368000000000002,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": 9.646450000000002,
+        "speedup_cpu_over_gpu": 0.6341607251213592
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1104,
+        "cpu_median_ms": 14.8261,
+        "gpu_median_ms": 12.669550000000001,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -2.1565499999999993,
+        "speedup_cpu_over_gpu": 1.1702152010134534
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1120,
+        "cpu_median_ms": 18.49825,
+        "gpu_median_ms": 13.7363,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -4.761949999999999,
+        "speedup_cpu_over_gpu": 1.3466690447937217
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1152,
+        "cpu_median_ms": 16.074,
+        "gpu_median_ms": 12.11195,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -3.9620500000000014,
+        "speedup_cpu_over_gpu": 1.327119084870727
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1280,
+        "cpu_median_ms": 26.74445,
+        "gpu_median_ms": 14.4896,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -12.254850000000001,
+        "speedup_cpu_over_gpu": 1.8457686892667846
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 1536,
+        "cpu_median_ms": 44.63355,
+        "gpu_median_ms": 36.24625,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -8.387299999999996,
+        "speedup_cpu_over_gpu": 1.2313977307997377
+      },
+      {
+        "workload": "matmul",
+        "problem_size": 2048,
+        "cpu_median_ms": 58.405249999999995,
+        "gpu_median_ms": 47.10495,
+        "gpu_device": "gpu:cupy",
+        "delta_ms": -11.300299999999993,
+        "speedup_cpu_over_gpu": 1.2398962317123783
+      }
+    ],
+    "crossover_interval": [
+      1088,
+      1104
+    ],
+    "crossover_estimate": 1096.0,
+    "trial": 2
+  }
+]

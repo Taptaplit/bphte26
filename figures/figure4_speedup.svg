@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560"><rect width="100%" height="100%" fill="white"/><text x="90" y="28" font-size="22" font-family="Arial">CPU runtime / GPU runtime</text>
+<line x1="90" y1="480" x2="865" y2="480" stroke="#333"/>
+<line x1="90" y1="45" x2="90" y2="480" stroke="#333"/>
+<text x="390.0" y="542" font-size="15">problem size</text>
+<text transform="translate(22,360.0) rotate(-90)" font-size="15">speedup (S=1 boundary)</text>
+<line x1="90" y1="98.0" x2="865" y2="98.0" stroke="#222" stroke-dasharray="5 5"/>
+<polyline points="293.9,469.9 334.7,480.0 375.5,455.9 416.3,445.9 457.1,426.0 497.9,399.0 538.7,360.5 579.5,327.6 620.3,179.7 661.1,163.3 701.8,179.6 742.6,163.3 783.4,193.7 824.2,188.7 865.0,138.3" fill="none" stroke="#17becf" stroke-width="3"/>
+<circle cx="293.9" cy="469.9" r="4" fill="#17becf"/>
+<circle cx="334.7" cy="480.0" r="4" fill="#17becf"/>
+<circle cx="375.5" cy="455.9" r="4" fill="#17becf"/>
+<circle cx="416.3" cy="445.9" r="4" fill="#17becf"/>
+<circle cx="457.1" cy="426.0" r="4" fill="#17becf"/>
+<circle cx="497.9" cy="399.0" r="4" fill="#17becf"/>
+<circle cx="538.7" cy="360.5" r="4" fill="#17becf"/>
+<circle cx="579.5" cy="327.6" r="4" fill="#17becf"/>
+<circle cx="620.3" cy="179.7" r="4" fill="#17becf"/>
+<circle cx="661.1" cy="163.3" r="4" fill="#17becf"/>
+<circle cx="701.8" cy="179.6" r="4" fill="#17becf"/>
+<circle cx="742.6" cy="163.3" r="4" fill="#17becf"/>
+<circle cx="783.4" cy="193.7" r="4" fill="#17becf"/>
+<circle cx="824.2" cy="188.7" r="4" fill="#17becf"/>
+<circle cx="865.0" cy="138.3" r="4" fill="#17becf"/>
+<polyline points="90.0,449.6 130.8,409.3 171.6,136.2 212.4,116.4 253.2,137.6 277.0,117.2 279.4,134.8 280.6,105.5 281.2,119.4 281.7,79.9 286.1,90.2 293.9,111.1 297.5,137.0 298.4,84.5 299.2,72.5 300.9,99.9 304.1,141.5 305.6,100.2 306.3,82.5 307.1,45.0 317.8,70.2 334.7,67.2" fill="none" stroke="#bcbd22" stroke-width="3"/>
+<circle cx="90.0" cy="449.6" r="4" fill="#bcbd22"/>
+<circle cx="130.8" cy="409.3" r="4" fill="#bcbd22"/>
+<circle cx="171.6" cy="136.2" r="4" fill="#bcbd22"/>
+<circle cx="212.4" cy="116.4" r="4" fill="#bcbd22"/>
+<circle cx="253.2" cy="137.6" r="4" fill="#bcbd22"/>
+<circle cx="277.0" cy="117.2" r="4" fill="#bcbd22"/>
+<circle cx="279.4" cy="134.8" r="4" fill="#bcbd22"/>
+<circle cx="280.6" cy="105.5" r="4" fill="#bcbd22"/>
+<circle cx="281.2" cy="119.4" r="4" fill="#bcbd22"/>
+<circle cx="281.7" cy="79.9" r="4" fill="#bcbd22"/>
+<circle cx="286.1" cy="90.2" r="4" fill="#bcbd22"/>
+<circle cx="293.9" cy="111.1" r="4" fill="#bcbd22"/>
+<circle cx="297.5" cy="137.0" r="4" fill="#bcbd22"/>
+<circle cx="298.4" cy="84.5" r="4" fill="#bcbd22"/>
+<circle cx="299.2" cy="72.5" r="4" fill="#bcbd22"/>
+<circle cx="300.9" cy="99.9" r="4" fill="#bcbd22"/>
+<circle cx="304.1" cy="141.5" r="4" fill="#bcbd22"/>
+<circle cx="305.6" cy="100.2" r="4" fill="#bcbd22"/>
+<circle cx="306.3" cy="82.5" r="4" fill="#bcbd22"/>
+<circle cx="307.1" cy="45.0" r="4" fill="#bcbd22"/>
+<circle cx="317.8" cy="70.2" r="4" fill="#bcbd22"/>
+<circle cx="334.7" cy="67.2" r="4" fill="#bcbd22"/>
+</svg>

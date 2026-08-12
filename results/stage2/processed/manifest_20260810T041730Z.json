@@ -1,0 +1,17 @@
+{
+  "limits": {
+    "matmul": {
+      "max_size": 512,
+      "min_size": 32
+    },
+    "vector": {
+      "max_size": 262144,
+      "min_size": 1024
+    }
+  },
+  "new_raw_measurements": 828,
+  "primary_sessions": 1,
+  "raw_csv": "results/stage2/raw/stage2_observations_20260810T041730Z.csv",
+  "reps": 3,
+  "run_id": "20260810T041730Z"
+}

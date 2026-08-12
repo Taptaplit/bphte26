@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560"><rect width="100%" height="100%" fill="white"/><text x="90" y="28" font-size="22" font-family="Arial">Matrix multiply CPU vs GPU runtime</text>
+<line x1="90" y1="480" x2="865" y2="480" stroke="#333"/>
+<line x1="90" y1="45" x2="90" y2="480" stroke="#333"/>
+<text x="390.0" y="542" font-size="15">matrix dimension</text>
+<text transform="translate(22,360.0) rotate(-90)" font-size="15">median runtime (ms, log)</text>
+<polyline points="90.0,480.0 219.2,472.3 348.3,314.1 477.5,273.6 606.7,224.4 682.2,144.3 689.8,163.1 693.5,131.5 695.3,141.2 697.1,143.5 711.0,128.0 735.8,126.3 747.1,118.7 749.9,124.9 752.5,113.4 757.8,133.5 767.9,143.3 772.7,99.7 775.1,89.0 777.4,92.1 811.4,60.6 865.0,45.0" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<circle cx="90.0" cy="480.0" r="4" fill="#1f77b4"/>
+<circle cx="219.2" cy="472.3" r="4" fill="#1f77b4"/>
+<circle cx="348.3" cy="314.1" r="4" fill="#1f77b4"/>
+<circle cx="477.5" cy="273.6" r="4" fill="#1f77b4"/>
+<circle cx="606.7" cy="224.4" r="4" fill="#1f77b4"/>
+<circle cx="682.2" cy="144.3" r="4" fill="#1f77b4"/>
+<circle cx="689.8" cy="163.1" r="4" fill="#1f77b4"/>
+<circle cx="693.5" cy="131.5" r="4" fill="#1f77b4"/>
+<circle cx="695.3" cy="141.2" r="4" fill="#1f77b4"/>
+<circle cx="697.1" cy="143.5" r="4" fill="#1f77b4"/>
+<circle cx="711.0" cy="128.0" r="4" fill="#1f77b4"/>
+<circle cx="735.8" cy="126.3" r="4" fill="#1f77b4"/>
+<circle cx="747.1" cy="118.7" r="4" fill="#1f77b4"/>
+<circle cx="749.9" cy="124.9" r="4" fill="#1f77b4"/>
+<circle cx="752.5" cy="113.4" r="4" fill="#1f77b4"/>
+<circle cx="757.8" cy="133.5" r="4" fill="#1f77b4"/>
+<circle cx="767.9" cy="143.3" r="4" fill="#1f77b4"/>
+<circle cx="772.7" cy="99.7" r="4" fill="#1f77b4"/>
+<circle cx="775.1" cy="89.0" r="4" fill="#1f77b4"/>
+<circle cx="777.4" cy="92.1" r="4" fill="#1f77b4"/>
+<circle cx="811.4" cy="60.6" r="4" fill="#1f77b4"/>
+<circle cx="865.0" cy="45.0" r="4" fill="#1f77b4"/>
+<text x="690" y="70" fill="#1f77b4" font-size="16">CPU</text>
+<polyline points="90.0,266.7 219.2,283.4 348.3,290.9 477.5,262.4 606.7,200.4 682.2,132.7 689.8,140.8 693.5,127.0 695.3,128.2 697.1,154.5 711.0,132.7 735.8,118.4 747.1,95.0 749.9,133.1 752.5,128.9 757.8,132.3 767.9,116.9 772.7,98.3 775.1,98.4 777.4,124.3 811.4,77.5 865.0,63.7" fill="none" stroke="#d62728" stroke-width="3"/>
+<circle cx="90.0" cy="266.7" r="4" fill="#d62728"/>
+<circle cx="219.2" cy="283.4" r="4" fill="#d62728"/>
+<circle cx="348.3" cy="290.9" r="4" fill="#d62728"/>
+<circle cx="477.5" cy="262.4" r="4" fill="#d62728"/>
+<circle cx="606.7" cy="200.4" r="4" fill="#d62728"/>
+<circle cx="682.2" cy="132.7" r="4" fill="#d62728"/>
+<circle cx="689.8" cy="140.8" r="4" fill="#d62728"/>
+<circle cx="693.5" cy="127.0" r="4" fill="#d62728"/>
+<circle cx="695.3" cy="128.2" r="4" fill="#d62728"/>
+<circle cx="697.1" cy="154.5" r="4" fill="#d62728"/>
+<circle cx="711.0" cy="132.7" r="4" fill="#d62728"/>
+<circle cx="735.8" cy="118.4" r="4" fill="#d62728"/>
+<circle cx="747.1" cy="95.0" r="4" fill="#d62728"/>
+<circle cx="749.9" cy="133.1" r="4" fill="#d62728"/>
+<circle cx="752.5" cy="128.9" r="4" fill="#d62728"/>
+<circle cx="757.8" cy="132.3" r="4" fill="#d62728"/>
+<circle cx="767.9" cy="116.9" r="4" fill="#d62728"/>
+<circle cx="772.7" cy="98.3" r="4" fill="#d62728"/>
+<circle cx="775.1" cy="98.4" r="4" fill="#d62728"/>
+<circle cx="777.4" cy="124.3" r="4" fill="#d62728"/>
+<circle cx="811.4" cy="77.5" r="4" fill="#d62728"/>
+<circle cx="865.0" cy="63.7" r="4" fill="#d62728"/>
+<text x="690" y="95" fill="#d62728" font-size="16">GPU end-to-end</text>
+<line x1="748.5" y1="45" x2="748.5" y2="480" stroke="#222" stroke-dasharray="6 5"/>
+<text x="756.5" y="70" font-size="14">crossover ~ 1096.0</text>
+</svg>

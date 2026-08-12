@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="88" y="28" font-family="Arial" font-size="20">Figure D. Adaptive search vs fixed grid</text>
+<line x1="88" y1="482" x2="886" y2="482" stroke="#222"/>
+<line x1="88" y1="46" x2="88" y2="482" stroke="#222"/>
+<text x="88" y="127" font-size="14">adaptive</text>
+<line x1="88" y1="145" x2="886" y2="145" stroke="#ccc"/>
+<circle cx="88.0" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="221.0" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="298.8" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="328.4" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="341.6" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="347.9" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="351.0" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="352.5" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="354.0" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="487.0" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="620.0" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="753.0" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="756.0" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="758.9" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="764.6" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="775.6" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="795.8" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="830.8" cy="145" r="5" fill="#1f77b4"/>
+<circle cx="886.0" cy="145" r="5" fill="#1f77b4"/>
+<line x1="754.5" y1="127" x2="754.5" y2="163" stroke="#1f77b4" stroke-width="2"/>
+<text x="88" y="227" font-size="14">fixed_grid</text>
+<line x1="88" y1="245" x2="886" y2="245" stroke="#ccc"/>
+<circle cx="88.0" cy="245" r="5" fill="#d62728"/>
+<circle cx="221.0" cy="245" r="5" fill="#d62728"/>
+<circle cx="354.0" cy="245" r="5" fill="#d62728"/>
+<circle cx="487.0" cy="245" r="5" fill="#d62728"/>
+<circle cx="620.0" cy="245" r="5" fill="#d62728"/>
+<circle cx="697.8" cy="245" r="5" fill="#d62728"/>
+<circle cx="753.0" cy="245" r="5" fill="#d62728"/>
+<circle cx="795.8" cy="245" r="5" fill="#d62728"/>
+<circle cx="830.8" cy="245" r="5" fill="#d62728"/>
+<circle cx="886.0" cy="245" r="5" fill="#d62728"/>
+<line x1="775.6" y1="227" x2="775.6" y2="263" stroke="#d62728" stroke-width="2"/>
+<text x="88" y="327" font-size="14">dense_reference</text>
+<line x1="88" y1="345" x2="886" y2="345" stroke="#ccc"/>
+<circle cx="722.2" cy="345" r="5" fill="#555"/>
+<circle cx="729.1" cy="345" r="5" fill="#555"/>
+<circle cx="735.8" cy="345" r="5" fill="#555"/>
+<circle cx="742.2" cy="345" r="5" fill="#555"/>
+<circle cx="748.4" cy="345" r="5" fill="#555"/>
+<circle cx="754.5" cy="345" r="5" fill="#555"/>
+<circle cx="760.4" cy="345" r="5" fill="#555"/>
+<circle cx="766.0" cy="345" r="5" fill="#555"/>
+<circle cx="771.6" cy="345" r="5" fill="#555"/>
+<circle cx="776.9" cy="345" r="5" fill="#555"/>
+<circle cx="782.1" cy="345" r="5" fill="#555"/>
+<circle cx="787.2" cy="345" r="5" fill="#555"/>
+<circle cx="792.2" cy="345" r="5" fill="#555"/>
+<circle cx="797.0" cy="345" r="5" fill="#555"/>
+<circle cx="801.7" cy="345" r="5" fill="#555"/>
+<circle cx="806.3" cy="345" r="5" fill="#555"/>
+<circle cx="810.8" cy="345" r="5" fill="#555"/>
+<line x1="751.5" y1="327" x2="751.5" y2="363" stroke="#555" stroke-width="2"/>
+<text x="385.0" y="542" font-size="14">matrix dimension</text></svg>

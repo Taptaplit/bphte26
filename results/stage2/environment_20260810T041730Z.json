@@ -1,0 +1,135 @@
+{
+  "cpu": {
+    "logical_count": 16,
+    "model": "11th Gen Intel(R) Core(TM) i7-11850H @ 2.50GHz",
+    "model_from_platform": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "physical_count": 8
+  },
+  "cuda": {
+    "driver_reported_cuda_version": "13.2",
+    "nvcc": {
+      "cmd": [
+        "nvcc",
+        "--version"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2023 NVIDIA Corporation\nBuilt on Fri_Sep__8_19:56:38_Pacific_Daylight_Time_2023\nCuda compilation tools, release 12.3, V12.3.52\nBuild cuda_12.3.r12.3/compiler.33281558_0"
+    },
+    "nvidia_smi": {
+      "cmd": [
+        "nvidia-smi"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Mon Aug 10 00:17:34 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 596.08                 Driver Version: 596.08         CUDA Version: 13.2     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA T1200 Laptop GPU      WDDM  |   00000000:01:00.0 Off |                  N/A |\n| N/A   62C    P8              5W /   20W |       0MiB /   4096MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A           12532    C+G   ...Browser\\Application\\brave.exe      N/A      |\n|    0   N/A  N/A           14284    C+G   ...2p2nqsd0c76g0\\app\\ChatGPT.exe      N/A      |\n|    0   N/A  N/A           16188    C+G   ...s\\Win64\\EpicGamesLauncher.exe      N/A      |\n+-----------------------------------------------------------------------------------------+"
+    },
+    "nvidia_smi_query": {
+      "cmd": [
+        "nvidia-smi",
+        "--query-gpu=name,memory.total,driver_version,vbios_version",
+        "--format=csv,noheader"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "NVIDIA T1200 Laptop GPU, 4096 MiB, 596.08, 90.17.74.00.61"
+    }
+  },
+  "detected_at_utc": "2026-08-10T04:17:34.807930+00:00",
+  "gpu": {
+    "nvidia_smi": [
+      {
+        "driver_reported_cuda_version": "13.2",
+        "driver_version": "596.08",
+        "memory_total_mib": 4096,
+        "name": "NVIDIA T1200 Laptop GPU",
+        "vbios_version": "90.17.74.00.61"
+      }
+    ]
+  },
+  "gpu_backends": {
+    "cupy": {
+      "available": true,
+      "cuda_runtime": 12090,
+      "error": null,
+      "version": "14.1.1"
+    },
+    "torch": {
+      "available": false,
+      "cuda_available": false,
+      "cuda_version": null,
+      "error": "ModuleNotFoundError(\"No module named 'torch'\")",
+      "version": null
+    }
+  },
+  "os": {
+    "machine": "AMD64",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "release": "11",
+    "system": "Windows",
+    "version": "10.0.26200"
+  },
+  "python": {
+    "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+    "version": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+    "version_short": "3.12.13"
+  },
+  "python_packages": {
+    "cupy": "14.1.1",
+    "matplotlib": null,
+    "numba": null,
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "torch": null
+  },
+  "ram": {
+    "total_bytes": 34065952768
+  },
+  "raw_probes": {
+    "powershell_cpu": {
+      "cmd": [
+        "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+        "-NoProfile",
+        "-Command",
+        "Get-CimInstance Win32_Processor | Select-Object Name,NumberOfCores,NumberOfLogicalProcessors | ConvertTo-Json"
+      ],
+      "returncode": 1,
+      "stderr": "Get-CimInstance : Access denied \nAt line:1 char:1\n+ Get-CimInstance Win32_Processor | Select-Object Name,NumberOfCores,Nu ...\n+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : PermissionDenied: (root\\cimv2:Win32_Processor:String) [Get-CimInstance], CimException\n    + FullyQualifiedErrorId : HRESULT 0x80041003,Microsoft.Management.Infrastructure.CimCmdlets.GetCimInstanceCommand",
+      "stdout": ""
+    },
+    "powershell_gpu": {
+      "cmd": [
+        "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+        "-NoProfile",
+        "-Command",
+        "Get-CimInstance Win32_VideoController | Select-Object Name,AdapterRAM,DriverVersion | ConvertTo-Json"
+      ],
+      "returncode": 1,
+      "stderr": "Get-CimInstance : Access denied \nAt line:1 char:1\n+ Get-CimInstance Win32_VideoController | Select-Object Name,AdapterRAM ...\n+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : PermissionDenied: (root\\cimv2:Win32_VideoController:String) [Get-CimInstance], CimExcept \n   ion\n    + FullyQualifiedErrorId : HRESULT 0x80041003,Microsoft.Management.Infrastructure.CimCmdlets.GetCimInstanceCommand",
+      "stdout": ""
+    },
+    "powershell_os": {
+      "cmd": [
+        "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+        "-NoProfile",
+        "-Command",
+        "Get-CimInstance Win32_OperatingSystem | Select-Object Caption,Version,BuildNumber,OSArchitecture | ConvertTo-Json"
+      ],
+      "returncode": 1,
+      "stderr": "Get-CimInstance : Access denied \nAt line:1 char:1\n+ Get-CimInstance Win32_OperatingSystem | Select-Object Caption,Version ...\n+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : PermissionDenied: (root\\cimv2:Win32_OperatingSystem:String) [Get-CimInstance], CimExcept \n   ion\n    + FullyQualifiedErrorId : HRESULT 0x80041003,Microsoft.Management.Infrastructure.CimCmdlets.GetCimInstanceCommand",
+      "stdout": ""
+    },
+    "powershell_ram": {
+      "cmd": [
+        "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+        "-NoProfile",
+        "-Command",
+        "Get-CimInstance Win32_ComputerSystem | Select-Object TotalPhysicalMemory | ConvertTo-Json"
+      ],
+      "returncode": 1,
+      "stderr": "Get-CimInstance : Access denied \nAt line:1 char:1\n+ Get-CimInstance Win32_ComputerSystem | Select-Object TotalPhysicalMem ...\n+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : PermissionDenied: (root\\cimv2:Win32_ComputerSystem:String) [Get-CimInstance], CimExcepti \n   on\n    + FullyQualifiedErrorId : HRESULT 0x80041003,Microsoft.Management.Infrastructure.CimCmdlets.GetCimInstanceCommand",
+      "stdout": ""
+    }
+  }
+}

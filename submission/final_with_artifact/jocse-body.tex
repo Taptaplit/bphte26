@@ -1,0 +1,32 @@
+\section{Motivation}
+
+Introductory performance reasoning can involve simplified rules that learners can test against measured systems. CrossOverTutor turns those rules into testable predictions. The prototype targets two claims: ``GPUs are always faster'' and ``a faster GPU kernel makes the application faster.'' The intended use is a short lab in which learners predict a crossover, run the local search, and explain why the measured boundary differs across timing definitions.
+
+The design is related to benchmark-based HPC teaching environments and reproducible training materials \cite{raoofy2024beast,reid2024hpc}. Its instructional structure follows prediction-observation-explanation: students first commit to an expectation, then reconcile it with measured evidence \cite{white1992probing}. The technical novelty is automated discovery of local counterexamples that distinguish resident device work from full offload cost. This complements performance models such as Roofline that emphasize workload-dependent hardware performance limits \cite{williams2009roofline}.
+
+\section{Method}
+
+For each problem size $n$, CrossOverTutor measures $D(n)=T_{\mathrm{GPU}}(n)-T_{\mathrm{CPU}}(n)$ and searches for sign changes. Dense matrix multiplication and SAXPY expose different compute-to-transfer ratios. Timings separate CPU operation time, GPU kernel-only time on resident arrays, and GPU end-to-end time including host-to-device and device-to-host transfers.
+
+Experiments used Windows 11, Python 3.12.13, NumPy 2.5.2 with scipy-openblas 0.3.34.0.0, CuPy 14.1.1, an Intel Core i7-11850H CPU, 32 GB RAM, and an NVIDIA T1200 Laptop GPU. The primary CPU condition used 8 BLAS threads. Each configuration used warmups, 20 repetitions, CUDA synchronization, median/IQR summaries, and numerical validation. The Stage 2 archive contains 18,720 raw observations, all correct.
+
+\section{Results}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth,height=1.65in,keepaspectratio]{figures/matrix_timing_boundaries.pdf}
+\caption{Dense matrix multiplication timing boundaries. The gray region marks measured sizes where the GPU kernel is faster than CPU but GPU end-to-end remains slower; the red band marks the five-session end-to-end crossover range.}
+\label{fig:matrix}
+\end{figure}
+
+Figure~\ref{fig:matrix} shows why timing-boundary language matters. Across five adaptive-search sessions, dense matrix multiplication had a GPU end-to-end crossover range of $n=1020$--$1208$ (median 1128, coefficient of variation 0.074). The resident GPU kernel-only boundary was much lower but noisier (median 342, coefficient of variation 0.324). At $n=1120$, CPU operation time was 23.383 ms, GPU kernel-only time was 17.274 ms, and GPU end-to-end time was 31.279 ms. Thus, the resident GPU computation required about 0.739 times the CPU runtime, while the full GPU path required 1.34 times the CPU runtime.
+
+The prototype found 27 dense-matrix sizes from $n=352$ to $n=1384$ where the GPU kernel beat CPU but GPU end-to-end remained slower. The same experiment can therefore support or refute a learner's claim depending on whether the learner means device computation or application-level offload. SAXPY produced the complementary case: no crossover was observed within the tested SAXPY range.
+
+\section{Educational Use and Limits}
+
+The classroom assessment artifact can be a short explanation of whether the prediction was falsified and which timing boundary made the difference. This abstract does not claim measured learning gains; that requires a later learner study.
+
+The evaluation also showed that CPU BLAS thread count materially affects measured crossover locations, reinforcing the need to define the software execution environment in instructional performance experiments.
+
+The technical evaluation is intentionally modest: one laptop, one CUDA GPU, and background-load-prone Windows measurements. This reflects the noisy, consumer-grade hardware environment in which students may actually run the tool. Library heuristics also made some matrix timings nonmonotonic. Code, raw measurements, processed results, environment captures, and reproduction scripts are available at \url{https://github.com/Taptaplit/bphte26}.

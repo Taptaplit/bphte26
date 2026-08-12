@@ -1,0 +1,90 @@
+{
+  "dense_reference_estimate": 1025.965332023985,
+  "budgets": [
+    {
+      "budget": 6,
+      "dense_reference_estimate": 1025.965332023985,
+      "adaptive_estimate": 895.2785009853776,
+      "adaptive_error": 130.68683103860735,
+      "adaptive_evaluation_count": 6,
+      "adaptive_runtime_seconds": 0.011887300002854317,
+      "adaptive_sampled_sizes": "32 64 512 768 1056 2048",
+      "fixed_estimate": 932.3152167279775,
+      "fixed_error": 93.65011529600747,
+      "fixed_evaluation_count": 6,
+      "fixed_runtime_seconds": 0.0010035000159405172,
+      "fixed_sampled_sizes": "32 64 128 384 896 2048"
+    },
+    {
+      "budget": 8,
+      "dense_reference_estimate": 1025.965332023985,
+      "adaptive_estimate": 999.8638048411498,
+      "adaptive_error": 26.101527182835184,
+      "adaptive_evaluation_count": 8,
+      "adaptive_runtime_seconds": 0.01547980000032112,
+      "adaptive_sampled_sizes": "32 64 512 768 904 968 1056 2048",
+      "fixed_estimate": 1153.5456539774657,
+      "fixed_error": 127.58032195348073,
+      "fixed_evaluation_count": 8,
+      "fixed_runtime_seconds": 0.0009809000184759498,
+      "fixed_sampled_sizes": "32 64 112 128 344 512 1128 2048"
+    },
+    {
+      "budget": 10,
+      "dense_reference_estimate": 1025.965332023985,
+      "adaptive_estimate": 1015.029011381388,
+      "adaptive_error": 10.936320642596911,
+      "adaptive_evaluation_count": 10,
+      "adaptive_runtime_seconds": 0.019219000008888543,
+      "adaptive_sampled_sizes": "32 64 512 768 904 968 1008 1032 1056 2048",
+      "fixed_estimate": 933.8674149421256,
+      "fixed_error": 92.09791708185935,
+      "fixed_evaluation_count": 10,
+      "fixed_runtime_seconds": 0.0009868000051937997,
+      "fixed_sampled_sizes": "32 64 96 128 256 320 512 768 1288 2048"
+    },
+    {
+      "budget": 12,
+      "dense_reference_estimate": 1025.965332023985,
+      "adaptive_estimate": 1025.965332023985,
+      "adaptive_error": 0.0,
+      "adaptive_evaluation_count": 12,
+      "adaptive_runtime_seconds": 0.03022040001815185,
+      "adaptive_sampled_sizes": "32 64 512 768 904 968 1008 1016 1024 1032 1056 2048",
+      "fixed_estimate": 1485.923636455877,
+      "fixed_error": 459.958304431892,
+      "fixed_evaluation_count": 12,
+      "fixed_runtime_seconds": 0.0011457999935373664,
+      "fixed_sampled_sizes": "32 64 96 112 128 256 320 512 768 960 1384 2048"
+    },
+    {
+      "budget": 16,
+      "dense_reference_estimate": 1025.965332023985,
+      "adaptive_estimate": 1025.965332023985,
+      "adaptive_error": 0.0,
+      "adaptive_evaluation_count": 16,
+      "adaptive_runtime_seconds": 0.0490705999545753,
+      "adaptive_sampled_sizes": "32 64 512 768 904 968 992 1000 1008 1016 1024 1032 1040 1056 1064 2048",
+      "fixed_estimate": 1166.6957340777149,
+      "fixed_error": 140.7304020537299,
+      "fixed_evaluation_count": 16,
+      "fixed_runtime_seconds": 0.001088000019080937,
+      "fixed_sampled_sizes": "32 64 96 112 120 127 128 256 320 384 512 768 896 1168 1536 2048"
+    },
+    {
+      "budget": 20,
+      "dense_reference_estimate": 1025.965332023985,
+      "adaptive_estimate": 1025.965332023985,
+      "adaptive_error": 0.0,
+      "adaptive_evaluation_count": 20,
+      "adaptive_runtime_seconds": 0.03905660001328215,
+      "adaptive_sampled_sizes": "32 64 512 768 904 936 960 968 992 1000 1008 1016 1024 1032 1040 1056 1064 1088 1096 2048",
+      "fixed_estimate": 1142.1838472295453,
+      "fixed_error": 116.21851520556038,
+      "fixed_evaluation_count": 20,
+      "fixed_runtime_seconds": 0.0012218999909237027,
+      "fixed_sampled_sizes": "32 64 96 112 120 124 126 127 128 256 320 356 384 512 768 872 1064 1320 1536 2048"
+    }
+  ],
+  "interpretation": "Budget-matched comparison uses archived Stage 2 measured medians as the oracle; no new timings were collected."
+}

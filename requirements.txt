@@ -1,0 +1,8 @@
+numpy
+pandas
+cupy-cuda12x ; platform_system == "Windows"
+threadpoolctl
+reportlab
+pypdf
+svglib
+pytest

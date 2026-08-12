@@ -1,0 +1,37 @@
+\documentclass[jocse]{jocseart}
+
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{balance}
+\usepackage{url}
+
+\setcopyright{jocsecopyright}
+\jocseDOI{10.22369/issn.2153-4136/x/x/x }
+
+\pagestyle{plain}
+\pagenumbering{gobble}
+
+\begin{document}
+
+\title{STUDENT PAPER: CrossOverTutor: Machine-Specific Counterexamples for Teaching CPU-GPU Performance Tradeoffs}
+
+\author{Vismay Patel}
+\affiliation{John P. Stevens High School, Edison, New Jersey, USA}
+
+\begin{abstract}
+CrossOverTutor is a prototype instructional tool for testing a simplified HPC performance assumption: that a faster GPU kernel automatically means a faster application. Learners make a prediction, then the tool searches their CPU--GPU system for a measured boundary. On an Intel i7-11850H laptop with an NVIDIA T1200 GPU, dense matrix multiplication produced a counterexample: at $n=1120$, resident GPU computation required 17.274 ms versus 23.383 ms on CPU, but GPU end-to-end execution including transfers required 31.279 ms. Across five controlled sessions, the GPU end-to-end crossover appeared between $n=1020$ and $n=1208$ (median 1128). This is a technical evaluation of an instructional artifact, not a human-subject learning study.
+\end{abstract}
+
+\keywords{HPC education, GPU computing, performance modeling, reproducibility, prediction-observation-explanation}
+
+\maketitle
+
+\input{jocse-body}
+
+\balance
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}

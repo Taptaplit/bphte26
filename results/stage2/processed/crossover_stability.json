@@ -1,0 +1,54 @@
+{
+  "matmul": {
+    "gpu_end_to_end": {
+      "bootstrap_median_ci95": [
+        1020.0,
+        1208.0
+      ],
+      "coefficient_of_variation": 0.07350819957303431,
+      "count": 5,
+      "estimates": [
+        1032.0,
+        1020.0,
+        1128.0,
+        1160.0,
+        1208.0
+      ],
+      "max": 1208.0,
+      "mean": 1109.6,
+      "median": 1128.0,
+      "min": 1020.0,
+      "stdev": 81.56469824623886
+    },
+    "gpu_kernel_only": {
+      "bootstrap_median_ci95": [
+        127.5,
+        354.0
+      ],
+      "coefficient_of_variation": 0.3236211225800647,
+      "count": 5,
+      "estimates": [
+        127.5,
+        350.0,
+        354.0,
+        334.0,
+        342.0
+      ],
+      "max": 354.0,
+      "mean": 301.5,
+      "median": 342.0,
+      "min": 127.5,
+      "stdev": 97.5717684578895
+    }
+  },
+  "vector": {
+    "gpu_end_to_end": {
+      "count": 0,
+      "estimates": []
+    },
+    "gpu_kernel_only": {
+      "count": 0,
+      "estimates": []
+    }
+  }
+}
